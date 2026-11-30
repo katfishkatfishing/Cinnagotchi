@@ -28,3 +28,36 @@ Then lapse used for doing repo. My hackatime wasnt working and i couldn't figure
 
 
 # PoTeto
+
+## 15/10
+Started my research for the components to be used in the pcb.
+
+I added all the required components including resistors and capacitors into the kicad schematics which took roughly an hour as it was my second time doing pcb stuff and first time doing it independently.  
+<img width="1917" height="982" alt="Screenshot" src="https://github.com/user-attachments/assets/d0e74fb4-8d50-4e2e-be3f-a7a484c0584f" />
+
+## 16/10
+Finished the pcb schematics using around 4 hours with the help of some datasheet researching and ai assistance.  
+<img width="1917" height="990" alt="image" src="https://github.com/user-attachments/assets/ba08eeb4-1c9e-4767-9c9e-133725b53162" /> 
+
+Excited to design my first PCB ^-^ (4pm). Assigned footprints and started desiging the pcb. I used four layers as my friends suggested it.
+
+This was the first design until I scrapped it and made a smaller one. Took me four-ish hours total here.  
+<img width="1917" height="971" alt="Screenshot" src="https://github.com/user-attachments/assets/279861d9-7884-476f-8cee-48b08a239ac2" />  
+<img width="1917" height="1078" alt="Screenshot" src="https://github.com/user-attachments/assets/a3df02a8-b00f-4a17-b250-588a04a9b712" />
+
+Unfortunately for me this was the last photo taken of the pcb before my kicad crashed without warning (at exactly 1:42am on 17/10) and my bum didn't save any work progress at all so I had to redo it.
+
+ <sub> I went to sleep after that </sub>
+
+ ## 17/10
+ Got up early in the morning straight to work and redid the PCB. I used it as an opportunity to further optimise the routing. One hour in and my goofy bum did not learn from my past mistakes and kicad crashed again, couldn't retrieve backup files so I redone it once more and saved everytime I place something.
+
+ Final product of learning from past mistakes and getting a hang of kicad controls.  
+<table>
+  <tr>
+    <td> <img width="707" height="846" alt="image" src="https://github.com/user-attachments/assets/aefb3e09-0b95-4b27-b871-0250354c14bc" /> </td>
+    <td> <img width="652" height="786" alt="image" src="https://github.com/user-attachments/assets/c908d00f-3fde-46d0-bf19-29fab8a9ad1f" /> </td>
+  </tr>
+</table>
+
+Through this experience I ended up with familiarizing myself with kicad (doing the same thing 3 times) and learnt the ways of a hobbyist, and most importantly, save files every 5 mins so I dont have to dig through backup files to come out empty handed. :sob:
