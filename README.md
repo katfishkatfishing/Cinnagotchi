@@ -59,6 +59,14 @@ P.S : What's better than just cinnamon roll? Cinnamon eating cinnamon roll!
 - 3 tactile button in the middle
 - USB-C port at the side
 
+## Assembly
+
+It's quite simple.
+1. Connect the PCB and screen together.
+2. Place them in their respective compartment in the bottom case and screw them to the standoffs.
+3. Close the case by putting on the top case and screwing the them shut with m.2 screw on the cheeks.
+4. Done. Have a cinnamon roll!
+
 ## BOM
 
 | Part                | Value              | Qty. | Price  per  Lot  (USD) | Source                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
