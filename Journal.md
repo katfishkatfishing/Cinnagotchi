@@ -18,5 +18,7 @@ Later, I made the compartment for the PCB roughly below where the lcd would be a
 <img width="959" height="489" alt="image" src="https://github.com/user-attachments/assets/e8038495-561f-472c-bb78-574e240deed2" />
 <img width="959" height="488" alt="image" src="https://github.com/user-attachments/assets/3b947a15-f81c-4cf4-9816-addcf930f2dc" />
 
+Last lapse used for doing repo. My hackatime wasnt working and i couldn't figure out how to configure wakatime so desperate measure. Also i fell asleep at the end T-T.
+
 
 PoTeto
