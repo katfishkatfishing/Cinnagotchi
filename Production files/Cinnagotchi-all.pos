@@ -1,0 +1,49 @@
+### Footprint positions - created on 2026-12-08T23:57:08 ###
+### Printed by KiCad version 10.0.5
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                          Package                                       PosX       PosY       Rot  Side
+C1        10uF                         C_0402_1005Metric                          73.6900   -54.5500  180.0000  top
+C2        22uF                         C_0402_1005Metric                          73.6900   -52.2500  180.0000  top
+C3        100nF                        C_0201_0603Metric                          73.9000   -53.0600  180.0000  top
+C4        100nF                        C_0201_0603Metric                          49.3800   -43.7700  180.0000  top
+C5        10uF                         C_0402_1005Metric                          49.3400   -46.2100  180.0000  top
+C6        4.7uF                        C_0402_1005Metric                          73.3900   -70.2100    0.0000  top
+C7        100nF                        C_0201_0603Metric                          73.5250   -71.0200    0.0000  top
+C8        100nF                        C_0201_0603Metric                          38.9000   -69.2000  180.0000  top
+C9        2.2nF                        C_0201_0603Metric                          38.9000   -70.2000  180.0000  top
+C10       10nF                         C_0201_0603Metric                          45.6000   -70.7000    0.0000  top
+C11       100nF                        C_0201_0603Metric                          47.9000   -70.5000  180.0000  top
+C14       100nF                        C_0201_0603Metric                          38.0300   -51.0000  180.0000  top
+C15       100nF                        C_0201_0603Metric                          62.9000   -63.5200    0.0000  top
+C16       100nF                        C_0201_0603Metric                          49.5400   -52.2300  180.0000  top
+C17       100nF                        C_0201_0603Metric                          49.5500   -52.9300  180.0000  top
+F1        Polyfuse                     Fuse_1206_3216Metric                       75.7300   -58.1300   90.0000  top
+J1        USB_C_Receptacle_USB2.0_16P  USB_C_Receptacle_GCT_USB4110               81.3600   -67.1100   90.0000  top
+J2        Conn_01x14_Socket            PinSocket_1x14_P1.00mm_Vertical            66.5000   -84.0900  -90.0000  top
+Q1        S8050                        TO-92_Inline                               68.7500   -78.4200  180.0000  top
+Q2        S8050                        TO-92_Inline                               74.2100   -78.4200  180.0000  top
+R1        5k1                          R_0402_1005Metric                          76.1300   -67.8500   90.0000  top
+R2        5k1                          R_0402_1005Metric                          76.1300   -65.8700  -90.0000  top
+R3        10k                          R_0402_1005Metric                          49.3200   -45.2800  180.0000  top
+R4        10k                          R_0402_1005Metric                          70.2200   -60.2500   90.0000  top
+R5        4k7                          R_0402_1005Metric                          70.4800   -68.7700   90.0000  top
+R6        4k7                          R_0402_1005Metric                          45.8300   -69.4300  180.0000  top
+R7        4k7                          R_0402_1005Metric                          45.8300   -68.4900  180.0000  top
+R9        10k                          R_0402_1005Metric                          63.1300   -62.7000  180.0000  top
+R10       10k                          R_0402_1005Metric                          49.3200   -51.4100    0.0000  top
+R11       10k                          R_0402_1005Metric                          49.3200   -53.7500    0.0000  top
+R12       10k                          R_0402_1005Metric                          68.1400   -75.4800  -90.0000  top
+R13       10k                          R_0402_1005Metric                          72.3300   -75.4800  -90.0000  top
+R14       4k7                          R_0402_1005Metric                          52.8700   -72.3200   90.0000  top
+R15       4k7                          R_0402_1005Metric                          52.8700   -69.6700  -90.0000  top
+SW1       SW_Push                      SW_PUSH_1P1T_6x3.5mm_H4.3_APEM_MJTP1243    64.0100   -74.6400   90.0000  top
+SW2       SW_Push                      SW_PUSH_1P1T_6x3.5mm_H4.3_APEM_MJTP1243    56.0000   -74.6400   90.0000  top
+SW3       SW_Push                      SW_PUSH_1P1T_6x3.5mm_H4.3_APEM_MJTP1243    60.0000   -74.6400   90.0000  top
+U1        ESP32-S3-WROOM-1             ESP32-S3-WROOM-1                           60.0000   -48.3000    0.0000  top
+U2        AMS1117-3.3                  SOT-223-3_TabPin2                          79.0000   -52.2500    0.0000  top
+U3        CP2102N-Axx-xQFN24           QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm        70.2325   -72.3000  180.0000  top
+U5        MPU-6050                     InvenSense_QFN-24_4x4mm_P0.5mm             42.2500   -69.9500  -90.0000  top
+U6        BH1750FVI-TR                 XDCR_BH1750FVI-TR                          50.5000   -71.0000    0.0000  top
+U7        TTP223-BA6                   SOT23-6                                    40.9600   -50.9900   90.0000  top
+## End
